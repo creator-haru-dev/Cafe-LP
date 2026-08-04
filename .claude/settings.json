@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m http.server 8642)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8642/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8642/css/style.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8642/js/main.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8642/favicon.svg)",
+      "Bash(python3 -)",
+      "Bash(find \"/Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP\" -type f 2>/dev/null | head -50)",
+      "Read(//Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/**)",
+      "Bash(grep -n \"background-image\\\\|<img\\\\|role=\\\\\"img\\\\\"\\\\|gradient\" \"/Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/css/style.css\" | head -30)",
+      "Read(//Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/css/**)",
+      "Bash(grep -no \"url\\('https://images.unsplash[^']*'\" \"/Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/css/style.css\" | wc -l *)",
+      "Bash(grep -c \"images.unsplash\" \"/Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/css/style.css\" \"/Users/komanoharuya/Documents/Web Development/GitHub/Hotel-LP/index.html\")"
+    ]
+  }
+}

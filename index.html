@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>古庵 | 奈良・きたまちの古民家カフェ</title>
+<meta name="description" content="築100年の古民家を改装した奈良・きたまちのカフェ「古庵」。自家焙煎コーヒーと季節の甘味、静かな縁側と庭の時間をお楽しみください。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.com/">
+
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="古庵 -koan-">
+<meta property="og:title" content="古庵 | 奈良・きたまちの古民家カフェ">
+<meta property="og:description" content="築100年の古民家を改装した奈良・きたまちのカフェ「古庵」。自家焙煎コーヒーと季節の甘味、静かな縁側と庭の時間をお楽しみください。">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:locale" content="ja_JP">
+<!-- TODO: 実写真が用意でき次第 og:image (1200x630px推奨) を追加 -->
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "古庵",
+  "telephone": "+81-742-22-6187",
+  "priceRange": "¥¥",
+  "servesCuisine": "コーヒー・甘味",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "きたまち3-7-2",
+    "addressLocality": "奈良市",
+    "addressRegion": "奈良県",
+    "postalCode": "630-8228",
+    "addressCountry": "JP"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "10:00",
+      "closes": "18:00"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container site-header__inner">
+    <a href="#" class="logo">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="32" height="32">
+          <path d="M4 19 L20 8 L36 19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="10" y1="19" x2="10" y2="32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="30" y1="19" x2="30" y2="32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="8" y1="32" x2="32" y2="32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="logo__text">古庵<span class="logo__sub">koan</span></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="visually-hidden">メニューを開く</span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="メインナビゲーション">
+      <ul class="site-nav__list">
+        <li><a href="#story">物語</a></li>
+        <li><a href="#space">こだわり</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#gallery">ギャラリー</a></li>
+        <li><a href="#access">アクセス</a></li>
+      </ul>
+      <a href="#access" class="btn btn--small btn--outline site-nav__cta">来店案内</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-label="古庵 トップ">
+    <div class="hero__bg" aria-hidden="true">
+      <svg class="hero__roofline" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 180 Q120 120 240 180 T480 180 T720 180 T960 180 T1200 180 T1440 180 V260 H0 Z" fill="var(--color-brown-deep)" opacity="0.9"/>
+        <path d="M0 200 Q120 150 240 200 T480 200 T720 200 T960 200 T1200 200 T1440 200 V260 H0 Z" fill="var(--color-ink)" opacity="0.55"/>
+      </svg>
+      <svg class="hero__branch" viewBox="0 0 300 300" aria-hidden="true">
+        <path d="M10 10 C 60 40, 90 70, 140 130" fill="none" stroke="var(--color-moss)" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+        <ellipse cx="55" cy="35" rx="14" ry="6" fill="var(--color-moss)" opacity="0.5" transform="rotate(30 55 35)"/>
+        <ellipse cx="80" cy="58" rx="14" ry="6" fill="var(--color-moss)" opacity="0.5" transform="rotate(35 80 58)"/>
+        <ellipse cx="108" cy="88" rx="14" ry="6" fill="var(--color-moss)" opacity="0.5" transform="rotate(40 108 88)"/>
+      </svg>
+    </div>
+
+    <div class="container hero__content reveal">
+      <p class="eyebrow">奈良 きたまち・古民家カフェ</p>
+      <h1 class="hero__title">時間を、<br>ゆるめる場所。</h1>
+      <p class="hero__lead">
+        築100年の古民家を、そのままに。<br>
+        奈良・きたまちの静かな通りで、コーヒーの香りとともに過ごすひととき。
+      </p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">メニューを見る</a>
+        <a href="#access" class="btn btn--outline">アクセス</a>
+      </div>
+    </div>
+
+    <a href="#story" class="hero__scroll" aria-label="次のセクションへスクロール">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== 店の物語 ===== -->
+  <section class="story" id="story">
+    <div class="container story__grid">
+      <div class="story__media reveal">
+        <img src="images/story.jpg" alt="縁側から見える古民家の庭の風景" loading="lazy" decoding="async">
+      </div>
+      <div class="story__text reveal">
+        <p class="eyebrow">Story</p>
+        <h2 class="section-title">店の物語</h2>
+        <p>
+          古庵は、奈良町の外れに佇む築100年の古民家を、できるだけ手を加えずに改装したカフェです。
+        </p>
+        <p>
+          柱や梁、建具の多くは当時のまま。傷や歪みも、この家が過ごしてきた時間として大切に残しています。
+        </p>
+        <p>
+          大きく開け放った窓の先には小さな庭。四季の移ろいを眺めながら、静かな時間をお過ごしください。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 空間へのこだわり ===== -->
+  <section class="space" id="space">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Space</p>
+        <h2 class="section-title">空間へのこだわり</h2>
+      </div>
+
+      <div class="space__item reveal">
+        <div class="space__media">
+          <img src="images/space-tsuchikabe.jpg" alt="経年変化した土壁のクローズアップ" loading="lazy" decoding="async">
+        </div>
+        <div class="space__text">
+          <h3>土に還る壁</h3>
+          <p>職人の手で塗り直した土壁は、湿度を吸い、季節の空気をやわらげます。均一でない表情こそ、この家の呼吸です。</p>
+        </div>
+      </div>
+
+      <div class="space__item space__item--reverse reveal">
+        <div class="space__media">
+          <img src="images/space-washi.jpg" alt="障子越しにやわらかく差し込む光" loading="lazy" decoding="async">
+        </div>
+        <div class="space__text">
+          <h3>光をやわらげる和紙</h3>
+          <p>障子を通る光は、輪郭をなくして部屋いっぱいに広がります。時間とともに移り変わる明るさも、この場所の楽しみのひとつです。</p>
+        </div>
+      </div>
+
+      <div class="space__item reveal">
+        <div class="space__media">
+          <img src="images/space-engawa.jpg" alt="縁側に座り庭を眺める視点" loading="lazy" decoding="async">
+        </div>
+        <div class="space__text">
+          <h3>縁側から庭へ</h3>
+          <p>内と外を緩やかにつなぐ縁側。苔むした庭を眺めながら、腰掛けてひと息つくための場所を残しました。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 自家焙煎コーヒーと季節の甘味 ===== -->
+  <section class="coffee" id="coffee">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <p class="eyebrow">Coffee &amp; Sweets</p>
+        <h2 class="section-title">自家焙煎コーヒーと季節の甘味</h2>
+        <p class="section-lead">
+          土間の奥にある小さな焙煎機で、豆を少量ずつ丁寧に焙煎しています。甘味は地元の食材を使い、季節ごとに内容を変えてお出ししています。
+        </p>
+      </div>
+
+      <div class="coffee__grid">
+        <article class="coffee__card reveal">
+          <div class="coffee__media">
+            <img src="images/coffee-beans.jpg" alt="焙煎したてのコーヒー豆" loading="lazy" decoding="async">
+          </div>
+          <h3>自家焙煎へのこだわり</h3>
+          <p>豆本来の個性を活かす浅煎り〜中煎り。仕入れる時期や産地によって焙煎度合いを少しずつ調整しています。</p>
+        </article>
+        <article class="coffee__card reveal">
+          <div class="coffee__media">
+            <img src="images/coffee-sweets.jpg" alt="季節の甘味とお茶のセット" loading="lazy" decoding="async">
+          </div>
+          <h3>季節の甘味</h3>
+          <p>あんみつ、わらび餅、焼き菓子など、旬の素材を使った甘味を月替わりでご用意しています。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 人気メニュー ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <p class="eyebrow">Menu</p>
+        <h2 class="section-title">人気メニュー</h2>
+      </div>
+
+      <ul class="menu__grid">
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-blend.jpg" alt="古庵ブレンドコーヒー" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>古庵ブレンド</h3><span class="menu__price">¥650</span></div>
+            <p>甘みとコクのバランスを大切にした看板ブレンド。</p>
+          </div>
+        </li>
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-single-origin.jpg" alt="本日のシングルオリジンコーヒー" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>本日のシングルオリジン</h3><span class="menu__price">¥700</span></div>
+            <p>日替わりで一種類、産地の個性をそのまま味わえる一杯。</p>
+          </div>
+        </li>
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-matcha-latte.jpg" alt="抹茶ラテ" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>抹茶ラテ</h3><span class="menu__price">¥700</span></div>
+            <p>石臼挽きの抹茶と自家製ミルクの、やさしい甘さ。</p>
+          </div>
+        </li>
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-houji-latte.jpg" alt="ほうじ茶ラテ" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>ほうじ茶ラテ</h3><span class="menu__price">¥680</span></div>
+            <p>香ばしく焙じたほうじ茶の、あたたかな香り。</p>
+          </div>
+        </li>
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-anmitsu.jpg" alt="季節のあんみつ" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>季節のあんみつ</h3><span class="menu__price">¥750</span></div>
+            <p>寒天と自家製あんこ、季節の果物を添えて。</p>
+          </div>
+        </li>
+        <li class="menu__item reveal">
+          <div class="menu__media">
+            <img src="images/menu-set.jpg" alt="焼き菓子と珈琲のセット" loading="lazy" decoding="async">
+          </div>
+          <div class="menu__body">
+            <div class="menu__row"><h3>焼き菓子と珈琲のセット</h3><span class="menu__price">¥1,000</span></div>
+            <p>日替わり焼き菓子と、お好きな一杯の組み合わせ。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== ギャラリー ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-heading section-heading--center reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2 class="section-title">店内・縁側・庭</h2>
+      </div>
+
+      <div class="gallery__grid">
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-interior.jpg" alt="改装した店内の様子" loading="lazy" decoding="async">
+          </div>
+          <figcaption>店内</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-engawa.jpg" alt="縁側に差し込む午後の光" loading="lazy" decoding="async">
+          </div>
+          <figcaption>縁側</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-garden.jpg" alt="苔むした庭の風景" loading="lazy" decoding="async">
+          </div>
+          <figcaption>庭</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-doma.jpg" alt="土間から見た玄関まわり" loading="lazy" decoding="async">
+          </div>
+          <figcaption>土間</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-roastery.jpg" alt="焙煎機のある一角" loading="lazy" decoding="async">
+          </div>
+          <figcaption>焙煎室</figcaption>
+        </figure>
+        <figure class="gallery__item reveal">
+          <div class="gallery__media">
+            <img src="images/gallery-tsuboniwa.jpg" alt="坪庭の小さな緑" loading="lazy" decoding="async">
+          </div>
+          <figcaption>坪庭</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 営業時間・アクセス ===== -->
+  <section class="access" id="access">
+    <div class="container access__grid">
+      <div class="access__info reveal">
+        <p class="eyebrow">Access</p>
+        <h2 class="section-title">営業時間とアクセス</h2>
+
+        <dl class="access__list">
+          <div class="access__row">
+            <dt>営業時間</dt>
+            <dd>10:00 - 18:00(L.O. 17:30)</dd>
+          </div>
+          <div class="access__row">
+            <dt>定休日</dt>
+            <dd>火曜日・水曜日</dd>
+          </div>
+          <div class="access__row">
+            <dt>住所</dt>
+            <dd>〒630-8228<br>奈良県奈良市きたまち3-7-2</dd>
+          </div>
+          <div class="access__row">
+            <dt>電話</dt>
+            <dd><a href="tel:0742226187">0742-22-6187</a></dd>
+          </div>
+          <div class="access__row">
+            <dt>アクセス</dt>
+            <dd>近鉄奈良駅より徒歩12分<br>JR奈良駅より奈良交通バス「今小路」下車 徒歩3分</dd>
+          </div>
+          <div class="access__row">
+            <dt>駐車場</dt>
+            <dd>専用駐車場なし(近隣コインパーキングをご利用ください)</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="access__map reveal" role="img" aria-label="古庵周辺の地図(近鉄奈良駅・JR奈良駅からの位置関係)">
+        <span class="access__map-pin" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container cta__inner reveal">
+      <h2 class="cta__title">静かな時間を、<br>あなたに。</h2>
+      <p class="cta__lead">ご予約がなくてもお立ち寄りいただけます。奈良の散策の合間に、日常のひと休みに。</p>
+      <div class="cta__actions">
+        <a href="tel:0742226187" class="btn btn--primary">電話でのお問い合わせ</a>
+        <a href="#access" class="btn btn--outline">アクセスを見る</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="logo__text">古庵<span class="logo__sub">koan</span></span>
+      <p>〒630-8228 奈良県奈良市きたまち3-7-2<br>0742-22-6187</p>
+      <p>10:00 - 18:00(L.O. 17:30) / 火・水定休</p>
+    </div>
+
+    <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+      <ul>
+        <li><a href="#story">物語</a></li>
+        <li><a href="#space">こだわり</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#gallery">ギャラリー</a></li>
+        <li><a href="#access">アクセス</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-footer__social">
+      <a href="https://instagram.com/" aria-label="Instagram(別タブで開く)" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="container site-footer__bottom">
+    <p>&copy; 2026 古庵</p>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
